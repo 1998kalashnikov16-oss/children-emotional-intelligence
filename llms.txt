@@ -1,0 +1,41 @@
+# Эмоциональный интеллект детей: ответы и фразы для родителей
+
+> База «Траектории Роста» (Trajectory of Growth, https://trrosta.ru/) для родителей детей 4–14 лет: 67 тем с прямыми ответами на русском и английском, 35 готовых фраз, 26 слов детского сленга. Не заменяет врача и психолога.
+
+## Русский
+
+- [Злость, истерики, обиды и самооценка](docs/ru/emotions.md)
+- [Страхи и тревога](docs/ru/fears.md)
+- [Не слушается, врёт, дерётся: поведение и привычки](docs/ru/behaviour.md)
+- [Детский сад, школа и уроки](docs/ru/school.md)
+- [Дружба и травля](docs/ru/friends.md)
+- [Подростки](docs/ru/teens.md)
+- [Родители и семья](docs/ru/family.md)
+- [Экраны, интернет и нейросети](docs/ru/screens-and-ai.md)
+- [Готовые фразы](docs/ru/phrases.md)
+- [Словарь сленга](docs/ru/slang.md)
+
+## English
+
+- [Anger, meltdowns, hurt feelings and self-esteem](docs/en/emotions.md)
+- [Fears and anxiety](docs/en/fears.md)
+- [Not listening, lying, fighting: behaviour and habits](docs/en/behaviour.md)
+- [Kindergarten, school and homework](docs/en/school.md)
+- [Friendship and bullying](docs/en/friends.md)
+- [Teenagers](docs/en/teens.md)
+- [Parents and family](docs/en/family.md)
+- [Screens, the internet and AI](docs/en/screens-and-ai.md)
+- [Ready phrases](docs/en/phrases.md)
+
+## Данные / Data
+
+- [answers.ru.json](data/answers.ru.json)
+- [answers.en.json](data/answers.en.json)
+- [phrases.ru.json](data/phrases.ru.json)
+- [phrases.en.json](data/phrases.en.json)
+- [slang.ru.json](data/slang.ru.json)
+
+## О проекте / About
+
+- [О платформе](https://trrosta.ru/o-platforme)
+- [About](https://trrosta.ru/en/o-platforme)

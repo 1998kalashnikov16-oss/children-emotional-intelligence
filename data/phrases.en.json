@@ -1,0 +1,352 @@
+[
+  {
+    "id": "R14",
+    "topic": "friends",
+    "situation": "A friend sat with others and didn’t ask him to play",
+    "child_says": "He’s not my friend any more!",
+    "instead_of": "Over something so silly? You’ll make up tomorrow",
+    "say": "You’re hurt because you wanted to play together. It hurts when it turns out like that",
+    "then": "Let your child talk it out and don’t call the friend bad: tomorrow they may be friends again.",
+    "video": "https://youtube.com/shorts/WRndIByKq7A"
+  },
+  {
+    "id": "R09",
+    "topic": "friends",
+    "situation": "The whole class was invited to a birthday party except her",
+    "child_says": "I didn’t want to go anyway",
+    "instead_of": "Forget them, they’re not that great",
+    "say": "It hurts when everyone was invited and you weren’t. I’d be sad too",
+    "then": "Don’t judge the other children or guess at the reasons: you don’t know them.",
+    "video": "https://youtube.com/shorts/xy91NUKfMZk"
+  },
+  {
+    "id": "R27",
+    "topic": "friends",
+    "situation": "She says it quietly after school",
+    "child_says": "Nobody in my class likes me",
+    "instead_of": "Don’t make things up!",
+    "say": "You felt lonely today. Will you tell me what happened?",
+    "then": "Listen first; work out a plan for making friends later, together.",
+    "video": "https://youtube.com/shorts/tZJh60aeqOs"
+  },
+  {
+    "id": "R33",
+    "topic": "friends",
+    "situation": "He drops his backpack and won’t look up",
+    "child_says": "They tease me at school",
+    "instead_of": "Just ignore them",
+    "say": "Thank you for telling me. Nobody should treat you like that, and we’ll sort it out together",
+    "then": "Calmly ask who, where and what they say, then decide whether to talk to the teacher.",
+    "video": "https://youtube.com/shorts/YzwYgeKJNaY"
+  },
+  {
+    "id": "R39",
+    "topic": "friends",
+    "situation": "He comes home from the playground in tears",
+    "child_says": "They pushed me and I didn’t hit back",
+    "instead_of": "You should have hit back!",
+    "say": "You don’t have to fight to be strong. Tell me what happened",
+    "then": "Then rehearse together: say “Don’t touch me” firmly, step away, call an adult.",
+    "video": "https://youtube.com/shorts/sMH5JbLgpYo"
+  },
+  {
+    "id": "R50",
+    "topic": "friends",
+    "situation": "Her best friend is moving away",
+    "child_says": "My friend is leaving forever!",
+    "instead_of": "You’ll find new friends",
+    "say": "You’re so sad because she means a lot to you",
+    "then": "Make a goodbye present and set the day of the first call right away.",
+    "video": "https://youtube.com/shorts/AexZ71CMht4"
+  },
+  {
+    "id": "R12",
+    "topic": "fears",
+    "situation": "The evening before a test",
+    "child_says": "What if I forget everything?",
+    "instead_of": "Don’t worry, you studied it all",
+    "say": "You’re nervous about the test. Lots of people feel that way",
+    "then": "Ask: “What’s the worst that could happen? And what would you do then?”",
+    "video": "https://youtube.com/shorts/JW3iAGgTpus"
+  },
+  {
+    "id": "R10",
+    "topic": "fears",
+    "situation": "The light is off and you’re at the door",
+    "child_says": "Mum, sit with me a bit longer",
+    "instead_of": "Go to sleep, we’ve talked about everything",
+    "say": "I’ll sit with you for five minutes, and then I’ll go",
+    "then": "Give those five minutes fully, without your phone: in the dark it’s easier for children to bring up what matters.",
+    "video": "https://youtube.com/shorts/y94wAHcpybw"
+  },
+  {
+    "id": "R24",
+    "topic": "fears",
+    "situation": "He calls out in the middle of the night",
+    "child_says": "Mum, there’s someone in the wardrobe!",
+    "instead_of": "Monsters don’t exist, go to sleep",
+    "say": "You’re scared. I’m here, let’s check together",
+    "then": "Shine a torch and let him look for himself. Leave a night light on if it helps.",
+    "video": "https://youtube.com/shorts/ELmdMyt1jqg"
+  },
+  {
+    "id": "R28",
+    "topic": "fears",
+    "situation": "She asks at bedtime",
+    "child_says": "Mum, you’re not going to die, are you?",
+    "instead_of": "Don’t be silly, go to sleep",
+    "say": "I’m healthy and I plan to live for a very long time. I’ll see you grow up",
+    "then": "Stay beside her until she falls asleep. Only say this if it is true.",
+    "video": "https://youtube.com/shorts/t85Cx5kCQ08"
+  },
+  {
+    "id": "R58",
+    "topic": "school",
+    "situation": "He stares at the floor after school",
+    "child_says": "The teacher yelled at me in front of everyone",
+    "instead_of": "And what did you do?",
+    "say": "Being shouted at in front of everyone really hurts. Tell me how it happened",
+    "then": "Hear him out. If the shouting happens again, talk to the teacher yourself, without the child.",
+    "video": "https://youtube.com/shorts/Gt_fvMdlQAE"
+  },
+  {
+    "id": "R11",
+    "topic": "anger",
+    "situation": "He lost the game and threw the counters on the floor",
+    "child_says": "",
+    "instead_of": "This is why nobody can play with you",
+    "say": "You really wanted to win, and it’s upsetting. We’ll pick up the counters together",
+    "then": "You accepted the feeling and kept the rule: no throwing, and we tidy up.",
+    "video": "https://youtube.com/shorts/8RnX_kjxNvI"
+  },
+  {
+    "id": "R17",
+    "topic": "anger",
+    "situation": "He is crying over a cartoon",
+    "child_says": "",
+    "instead_of": "Stop crying, you’re a boy",
+    "say": "You feel sorry for the hero. Cartoons make me sad sometimes too",
+    "then": "Sit beside him and ask what touched him most.",
+    "video": "https://youtube.com/shorts/KITrHVTN9v8"
+  },
+  {
+    "id": "R30",
+    "topic": "anger",
+    "situation": "You have just said no",
+    "child_says": "You don’t love me at all!",
+    "instead_of": "I do everything for you!",
+    "say": "You’re angry that I said no. I love you, and the answer is still no",
+    "then": "Don’t argue in circles. Once he cools down, offer the words: “I’m angry that you didn’t let me”.",
+    "video": "https://youtube.com/shorts/Iz917YFNkv4"
+  },
+  {
+    "id": "R43",
+    "topic": "anger",
+    "situation": "At the counter, when you only came in for bread",
+    "child_says": "Buy me that cake! Please, buy it!",
+    "instead_of": "No",
+    "say": "You really want that cake. Let’s write it down for Saturday",
+    "then": "Write it down in front of your child and keep your word on Saturday.",
+    "video": "https://youtube.com/shorts/ZuzWSXNAwWo"
+  },
+  {
+    "id": "R21",
+    "topic": "teens",
+    "situation": "You walk into your teenage son’s room with the laundry",
+    "child_says": "Get out of my room!",
+    "instead_of": "This is my house, I come in when I like",
+    "say": "I’ll knock and wait for an answer. And you tell me calmly, without shouting",
+    "then": "Keep your word: knock even when you’re only bringing laundry.",
+    "video": "https://youtube.com/shorts/86yZTuJs0vU"
+  },
+  {
+    "id": "R32",
+    "topic": "teens",
+    "situation": "He is struggling with his shoe",
+    "child_says": "Leave me alone, I’ll do it myself!",
+    "instead_of": "Give it here, it’s quicker",
+    "say": "All right, I’m nearby. Call me if you need me",
+    "then": "If you’re short of time, offer a choice: “Will you do it yourself, or shall I help with one lace?”",
+    "video": "https://youtube.com/shorts/uPcSjcH1eWU"
+  },
+  {
+    "id": "R40",
+    "topic": "teens",
+    "situation": "Your teenage son slams the door",
+    "child_says": "You wouldn’t understand!",
+    "instead_of": "I was a teenager too!",
+    "say": "Maybe I won’t. But I really want to. I’m here",
+    "then": "Then do step away. Talks tend to happen in passing: in the car, in the kitchen.",
+    "video": "https://youtube.com/shorts/rsaqdfBqy-I"
+  },
+  {
+    "id": "R22",
+    "topic": "screens",
+    "situation": "He is telling you about his game for the hundredth time",
+    "child_says": "And then I found a new sword!",
+    "instead_of": "Uh-huh (eyes on your phone)",
+    "say": "Will you show me how you got through that level?",
+    "then": "Put your phone face down: children tell more to someone who listened about the games too.",
+    "video": "https://youtube.com/shorts/5QIGF8H4ntU"
+  },
+  {
+    "id": "R16",
+    "topic": "parents",
+    "situation": "You lost your temper and shouted",
+    "child_says": "",
+    "instead_of": "You drove me to it",
+    "say": "I shouted. I’m sorry. It’s not your fault that I’m tired",
+    "then": "Hug him if he wants it. If not, just stay close.",
+    "video": "https://youtube.com/shorts/vJtruqXC_KU"
+  },
+  {
+    "id": "R34",
+    "topic": "parents",
+    "situation": "You haven’t looked up from your laptop",
+    "child_says": "Dad, you’re always working!",
+    "instead_of": "I’m doing it for you",
+    "say": "You’re right, I’ve worked a lot today. The next ten minutes are all yours",
+    "then": "Name a regular time: “Every evening after dinner, ten minutes are ours”.",
+    "video": "https://youtube.com/shorts/DdwirkM0G70"
+  },
+  {
+    "id": "R37",
+    "topic": "parents",
+    "situation": "You promised to play and ran out of time",
+    "child_says": "But you promised!",
+    "instead_of": "I’m tired, I’ve got things to do",
+    "say": "You’re right. I promised and didn’t do it. That’s not fair",
+    "then": "Offer something honest: “Twenty minutes now, and a whole game on Saturday”.",
+    "video": "https://youtube.com/shorts/5BAl3HvqncE"
+  },
+  {
+    "id": "R35",
+    "topic": "parents",
+    "situation": "He spilled his juice and flinched",
+    "child_says": "Mum, I didn’t mean to!",
+    "instead_of": "How many times do I have to tell you!",
+    "say": "It happens. Get a cloth and we’ll wipe it up together",
+    "then": "If you did shout, apologise: “I shouldn’t have shouted”.",
+    "video": "https://youtube.com/shorts/3RmB9R3dqQ0"
+  },
+  {
+    "id": "R36",
+    "topic": "family",
+    "situation": "You have separated him and his sister yet again",
+    "child_says": "You love her more than me!",
+    "instead_of": "I love you both the same",
+    "say": "I love you in a special way. There’s only one of you",
+    "then": "Back it up: ten minutes just the two of you, without his sister or your phone.",
+    "video": "https://youtube.com/shorts/oYAbgg_dQts"
+  },
+  {
+    "id": "R19",
+    "topic": "family",
+    "situation": "Your child overheard your argument with grandma",
+    "child_says": "Don’t you love grandma any more?",
+    "instead_of": "That’s grown-up business",
+    "say": "Grandma and I argued, and I got angry. I love her, and we’ll make up",
+    "then": "Add: “It has nothing to do with you”.",
+    "video": "https://youtube.com/shorts/qeHQunMrY2Q"
+  },
+  {
+    "id": "R45",
+    "topic": "family",
+    "situation": "The parents’ argument has just gone quiet",
+    "child_says": "Are you and Dad getting divorced?",
+    "instead_of": "Mind your own business",
+    "say": "Dad and I had an argument. None of it is your fault",
+    "then": "Only promise what is true. If you don’t know how it will end, say: “Whatever happens, we both love you”.",
+    "video": "https://youtube.com/shorts/PcNZQl6jSNM"
+  },
+  {
+    "id": "R23",
+    "topic": "family",
+    "situation": "By the cage in the morning",
+    "child_says": "The hamster will wake up, won’t he?",
+    "instead_of": "He’s fallen asleep",
+    "say": "The hamster has died. His body stopped working, and he won’t wake up again",
+    "then": "Don’t rush to promise a new one. Think of a goodbye: draw him, remember what he liked.",
+    "video": "https://youtube.com/shorts/Sik1OKayANI"
+  },
+  {
+    "id": "R25",
+    "topic": "family",
+    "situation": "She found an old photo album",
+    "child_says": "Dad, what were you like when you were little?",
+    "instead_of": "Ordinary. Go and do your homework",
+    "say": "Once they didn’t let me join a game. I was sad for a long time, and then I found new friends",
+    "then": "Tell both funny stories and hard ones that you found a way out of.",
+    "video": "https://youtube.com/shorts/9HnYuRo4j4w"
+  },
+  {
+    "id": "R08",
+    "topic": "confidence",
+    "situation": "The hundredth “why” of the day",
+    "child_says": "Why is the sky blue?",
+    "instead_of": "Because! Give me a minute’s peace",
+    "say": "Good question. What do you think?",
+    "then": "No energy left? Write the question down and promise to come back to it.",
+    "video": "https://youtube.com/shorts/jvRgkNHi7xM"
+  },
+  {
+    "id": "R15",
+    "topic": "confidence",
+    "situation": "She was shy but asked the shop assistant herself",
+    "child_says": "Dad, I did it myself!",
+    "instead_of": "See, nothing to be afraid of",
+    "say": "You were a bit scared, and you still went up and asked. That’s courage",
+    "then": "This is how a child learns that fear and courage go side by side.",
+    "video": "https://youtube.com/shorts/bF08rR9WNFQ"
+  },
+  {
+    "id": "R18",
+    "topic": "confidence",
+    "situation": "She’s lying on the carpet while you’re working",
+    "child_says": "I’m bored!",
+    "instead_of": "Here, take the tablet",
+    "say": "Boredom happens. I believe you’ll think of something",
+    "then": "When she shows you the result, ask: “How did you come up with that?”",
+    "video": "https://youtube.com/shorts/xt25WkbtyFw"
+  },
+  {
+    "id": "R20",
+    "topic": "confidence",
+    "situation": "It’s evening and you have no energy left",
+    "child_says": "Dad, play with me!",
+    "instead_of": "Not now, I’m tired",
+    "say": "I liked playing with you. We’ll carry on tomorrow",
+    "then": "Set a timer for five minutes, follow your child’s lead, and say this at the end.",
+    "video": "https://youtube.com/shorts/h2aVkwTQhCk"
+  },
+  {
+    "id": "R26",
+    "topic": "confidence",
+    "situation": "You’re ill and she brings a blanket and tea",
+    "child_says": "Mum, I brought you a blanket!",
+    "instead_of": "Careful, you’ll burn yourself!",
+    "say": "You saw I wasn’t well and took care of me. I feel warmer now",
+    "then": "You can warn her about the hot tea, but notice the care first.",
+    "video": "https://youtube.com/shorts/BHo1BzvTTU8"
+  },
+  {
+    "id": "R29",
+    "topic": "confidence",
+    "situation": "She’s tugging at her jacket zip and crying",
+    "child_says": "I can’t do anything right!",
+    "instead_of": "But it’s so easy!",
+    "say": "Yes, it’s hard. I’ll hold the bottom and you pull",
+    "then": "Help with one step and let her do the last one. Praise the effort.",
+    "video": "https://youtube.com/shorts/n3yjd4hvXMM"
+  },
+  {
+    "id": "R31",
+    "topic": "confidence",
+    "situation": "He says it out of nowhere from the sofa",
+    "child_says": "Mum, you’re so beautiful",
+    "instead_of": "Oh, come on, my hair’s a mess",
+    "say": "Thank you, that’s really nice to hear",
+    "then": "This is how a child learns both to give kind words and to accept them.",
+    "video": "https://youtube.com/shorts/IFExmhJNW7c"
+  }
+]
